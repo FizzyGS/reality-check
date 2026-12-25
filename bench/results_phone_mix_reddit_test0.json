@@ -1,0 +1,37 @@
+{
+  "model": "bench/phone_mix",
+  "data": "reddit_test0",
+  "original_files": {
+    "n_real": 400,
+    "n_fake": 400,
+    "auc": 0.9792,
+    "fake_caught_at_0.5": 0.915,
+    "real_flagged_at_0.5": 0.0675,
+    "fake_caught_at_5pct_false_alarms": 0.895
+  },
+  "as_seen_in_feed": {
+    "n_real": 400,
+    "n_fake": 400,
+    "auc": 0.9756,
+    "fake_caught_at_0.5": 0.92,
+    "real_flagged_at_0.5": 0.0775,
+    "fake_caught_at_5pct_false_alarms": 0.89
+  },
+  "seconds": 149,
+  "feed_image": {
+    "n_real": 316,
+    "n_fake": 34,
+    "auc": 0.9777,
+    "fake_caught_at_0.5": 0.8824,
+    "real_flagged_at_0.5": 0.0601,
+    "fake_caught_at_5pct_false_alarms": 0.8824
+  },
+  "feed_video": {
+    "n_real": 84,
+    "n_fake": 366,
+    "auc": 0.9557,
+    "fake_caught_at_0.5": 0.9235,
+    "real_flagged_at_0.5": 0.1429,
+    "fake_caught_at_5pct_false_alarms": 0.847
+  }
+}

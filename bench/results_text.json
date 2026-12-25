@@ -1,0 +1,36 @@
+{
+  "human": 338,
+  "ai": 56,
+  "tropa-mini": {
+    "auc": 0.9987,
+    "caught_at_1pct_false_alarms": 0.982,
+    "that_threshold": 0.9986,
+    "at_0.976": {
+      "caught": 1.0,
+      "human_flagged": 0.0473
+    },
+    "at_0.5": {
+      "caught": 1.0,
+      "human_flagged": 0.1834
+    },
+    "caught_per_model_at_0.976": {
+      "ai_generated_2026-09-29": "56/56"
+    }
+  },
+  "tmr": {
+    "auc": 0.8722,
+    "caught_at_1pct_false_alarms": 0.571,
+    "that_threshold": 0.9678,
+    "at_0.976": {
+      "caught": 0.518,
+      "human_flagged": 0.0089
+    },
+    "at_0.5": {
+      "caught": 0.768,
+      "human_flagged": 0.1923
+    },
+    "caught_per_model_at_0.976": {
+      "ai_generated_2026-09-29": "29/56"
+    }
+  }
+}

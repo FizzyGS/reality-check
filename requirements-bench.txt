@@ -1,0 +1,11 @@
+# Extra packages for the tests and the training in bench/
+-r requirements.txt
+accelerate==1.16.0
+datasets==5.2.0
+librosa==1.0.1
+onnx==1.24.0
+onnxruntime==1.32.0
+onnxscript==0.7.2
+pyarrow==27.0.0
+scikit-learn==1.10.0
+websockets==17.4

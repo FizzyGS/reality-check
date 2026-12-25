@@ -1,0 +1,12 @@
+{
+  "name": "Reality Check",
+  "slogan": "Know what's real.",
+  "accent": "#3EA6FF",
+  "background": "#07101F",
+  "tile": "#111E33",
+  "text": "#F4F6FA",
+  "muted": "#9DB0CC",
+  "real": "#3EA6FF",
+  "unsure": "#FFC145",
+  "ai": "#FF4B3A"
+}

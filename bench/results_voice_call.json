@@ -1,0 +1,104 @@
+{
+  "edge": 0.85,
+  "test_clips": {
+    "real": 300,
+    "ai": 215
+  },
+  "test_recordings_never_heard_in_training": true,
+  "clean": {
+    "before: AI caught": "159/215",
+    "before: real flagged": "8/300",
+    "now: AI caught": "169/215",
+    "now: real flagged": "0/300",
+    "now: AI called no signs": "13/215",
+    "now per generator": {
+      "el": "20/47",
+      "hg": "12/14",
+      "hu": "33/33",
+      "lv": "26/26",
+      "po": "35/52",
+      "sp": "43/43",
+      "yt": "0/300"
+    }
+  },
+  "internet call": {
+    "before: AI caught": "160/215",
+    "before: real flagged": "10/300",
+    "now: AI caught": "170/215",
+    "now: real flagged": "0/300",
+    "now: AI called no signs": "15/215",
+    "now per generator": {
+      "el": "20/47",
+      "hg": "12/14",
+      "hu": "33/33",
+      "lv": "26/26",
+      "po": "36/52",
+      "sp": "43/43",
+      "yt": "0/300"
+    }
+  },
+  "phone line": {
+    "before: AI caught": "176/215",
+    "before: real flagged": "15/300",
+    "now: AI caught": "180/215",
+    "now: real flagged": "0/300",
+    "now: AI called no signs": "7/215",
+    "now per generator": {
+      "el": "23/47",
+      "hg": "13/14",
+      "hu": "33/33",
+      "lv": "26/26",
+      "po": "42/52",
+      "sp": "43/43",
+      "yt": "0/300"
+    }
+  },
+  "internet call, phone's own speaker": {
+    "before: AI caught": "44/215",
+    "before: real flagged": "9/300",
+    "now: AI caught": "119/215",
+    "now: real flagged": "0/300",
+    "now: AI called no signs": "25/215",
+    "now per generator": {
+      "el": "14/47",
+      "hg": "10/14",
+      "hu": "33/33",
+      "lv": "18/26",
+      "po": "12/52",
+      "sp": "32/43",
+      "yt": "0/300"
+    }
+  },
+  "phone line, phone's own speaker": {
+    "before: AI caught": "69/215",
+    "before: real flagged": "13/300",
+    "now: AI caught": "130/215",
+    "now: real flagged": "0/300",
+    "now: AI called no signs": "21/215",
+    "now per generator": {
+      "el": "16/47",
+      "hg": "11/14",
+      "hu": "33/33",
+      "lv": "18/26",
+      "po": "18/52",
+      "sp": "34/43",
+      "yt": "0/300"
+    }
+  },
+  "internet call, across a table": {
+    "before: AI caught": "2/215",
+    "before: real flagged": "2/300",
+    "now: AI caught": "30/215",
+    "now: real flagged": "0/300",
+    "now: AI called no signs": "100/215",
+    "now per generator": {
+      "el": "0/47",
+      "hg": "4/14",
+      "hu": "16/33",
+      "lv": "0/26",
+      "po": "2/52",
+      "sp": "8/43",
+      "yt": "0/300"
+    }
+  }
+}

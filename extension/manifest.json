@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Reality Check",
+  "version": "0.4",
+  "minimum_chrome_version": "116",
+  "description": "Labels AI-made photos and videos while you scroll. Checked on your own computer.",
+  "permissions": ["storage", "tabs", "tabCapture", "offscreen", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "Reality Check" },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["brand.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

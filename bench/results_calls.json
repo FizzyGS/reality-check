@@ -1,0 +1,37 @@
+{
+  "clean": {
+    "auc": 0.951,
+    "AI caught": "69/98",
+    "real flagged": "3/102",
+    "real median": 0.057,
+    "AI median": 0.975
+  },
+  "internet call": {
+    "auc": 0.942,
+    "AI caught": "70/98",
+    "real flagged": "3/102",
+    "real median": 0.075,
+    "AI median": 0.982
+  },
+  "phone call (8 kHz)": {
+    "auc": 0.959,
+    "AI caught": "78/98",
+    "real flagged": "3/102",
+    "real median": 0.146,
+    "AI median": 0.996
+  },
+  "internet call on loudspeaker": {
+    "auc": 0.635,
+    "AI caught": "2/98",
+    "real flagged": "0/102",
+    "real median": 0.019,
+    "AI median": 0.044
+  },
+  "phone call on loudspeaker": {
+    "auc": 0.67,
+    "AI caught": "3/98",
+    "real flagged": "2/102",
+    "real median": 0.018,
+    "AI median": 0.06
+  }
+}

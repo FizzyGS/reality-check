@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test feed</title>
+<style>
+  body { margin: 0; background: #fff; color: #0f1419; font: 16px/1.45 system-ui, sans-serif; }
+  header { position: sticky; top: 0; background: #ffffffee; border-bottom: 1px solid #e6ecf0; padding: 14px 16px; font-weight: 700; z-index: 1; }
+  main { max-width: 600px; margin: 0 auto; border-inline: 1px solid #e6ecf0; min-height: 100vh; }
+  article { display: grid; grid-template-columns: 44px 1fr; gap: 0 12px; padding: 14px 16px; border-bottom: 1px solid #e6ecf0; }
+  i { width: 44px; height: 44px; border-radius: 50%; background: #cfd9de; }
+  b { font-weight: 700; } span { color: #536471; }
+  p { margin: 2px 0 10px; }
+  img, video { width: 100%; max-height: 560px; object-fit: cover; border-radius: 16px; display: block; background: #eff3f4; }
+</style>
+</head>
+<body>
+<main><header>Test feed</header><div id="feed"></div></main>
+<script src="feed.js"></script>
+<script>
+  const names = ["Test account 1", "Test account 2", "Test account 3", "Test account 4"];
+  document.getElementById("feed").innerHTML = FEED.map((f, i) => `
+    <article><i></i><div><b>${names[i % 4]}</b> <span>· ${i + 1}h</span><p>Post ${i + 1}</p>${
+      /\.(mp4|webm)$/.test(f) ? `<video src="media/${f}" muted loop autoplay playsinline></video>` : `<img src="media/${f}" alt="Photo in post ${i + 1}">`
+    }</div></article>`).join("");
+</script>
+</body>
+</html>

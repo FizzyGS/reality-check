@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by brand/apply.py -->
+<resources>
+    <color name="ink">#07101F</color>
+    <color name="accent">#3EA6FF</color>
+</resources>

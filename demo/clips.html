@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clip test</title>
+<style>body{margin:0 auto;max-width:600px;font:16px system-ui,sans-serif;padding:80px 16px}video{width:100%;border-radius:16px;display:block;margin:6px 0 28px}</style>
+</head>
+<body>
+<script>
+  // clips.html?s_00.mp4,v_01.mp4 plays the named clips with sound
+  // clips.html?mute,v_01.mp4 plays without sound
+  const names = location.search.slice(1).split(",");
+  for (const f of names.filter((n) => n !== "mute")) {
+    const v = Object.assign(document.createElement("video"), { src: "media/" + f, controls: true, autoplay: true, loop: true, muted: names.includes("mute"), playsInline: true });
+    document.body.append(v);
+  }
+</script>
+</body>
+</html>

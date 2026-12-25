@@ -1,0 +1,49 @@
+# Local tools, builds and test data
+tools/*
+!tools/serve_app.py
+!tools/install-on-phone.ps1
+!tools/get_models.py
+.claude/
+backup-*/
+.worker-state/
+.screenplay/
+__pycache__/
+*.log
+build/
+.gradle/
+local.properties
+*.apk
+*.zip
+
+# Keys and the pairing code stay on this laptop
+engine/keys.env
+engine/pairing.txt
+
+# Trained models: too big for git, they are in the release (tools/get_models.py)
+engine/.venv/
+engine/backup/
+engine/our_model/big.pt
+engine/our_model/model.safetensors
+engine/our_voice/model.safetensors
+bench/data/
+bench/*.onnx
+bench/phone_*/
+bench/v4/
+bench/v4big/
+bench/voice_call/
+
+# Pictures and clips made by others, raw recordings, pitch notes
+demo/media/
+demo/social/
+demo/calls/
+demo/sheet.png
+demo/feed.js
+demo/answers.json
+slides/
+video-pictures/
+video/*.mp4
+video/screenplay/**/*.mp4
+video/screenplay/**/*.webm
+video/screenplay/*.png
+first-working-version.png
+new-look.png

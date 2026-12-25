@@ -1,0 +1,48 @@
+{
+  "clips_tested": 200,
+  "bands 0.3/0.8": {
+    "fake: AI/unsure/real": [
+      0.724,
+      0.173,
+      0.102
+    ],
+    "real: AI/unsure/real": [
+      0.029,
+      0.147,
+      0.824
+    ]
+  },
+  "bands 0.3/0.85": {
+    "fake: AI/unsure/real": [
+      0.704,
+      0.194,
+      0.102
+    ],
+    "real: AI/unsure/real": [
+      0.029,
+      0.147,
+      0.824
+    ]
+  },
+  "bands 0.3/0.9": {
+    "fake: AI/unsure/real": [
+      0.633,
+      0.265,
+      0.102
+    ],
+    "real: AI/unsure/real": [
+      0.02,
+      0.157,
+      0.824
+    ]
+  },
+  "called AI per generator (0.85)": {
+    "el": "5/21",
+    "hg": "7/11",
+    "hu": "8/8",
+    "lv": "16/18",
+    "po": "14/19",
+    "real": "3/102",
+    "sp": "19/21"
+  }
+}

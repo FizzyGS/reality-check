@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reality Check demo page</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #101114; color: #f1f2f4; font: 16px/1.5 "Segoe UI Variable Text", "Segoe UI", Roboto, system-ui, sans-serif; }
+  body.clear { background: transparent; }
+  /* grid: like a home page or picture search. one: a single post. feed: posts under each other. */
+  .grid { columns: 3; column-gap: 18px; padding: 76px 40px 40px; } .grid figure { break-inside: avoid; margin-bottom: 22px; }
+  .one { min-height: 100vh; display: grid; place-content: center; padding: 76px 40px 36px; } .one figure { width: min(860px, 88vw); }
+  .one img, .one video { max-height: 72vh; }
+  .feed { max-width: 560px; margin: 0 auto; padding: 70px 16px; } .feed figure { margin-bottom: 30px; }
+  img, video { width: 100%; display: block; object-fit: cover; border-radius: 18px; background: #1d1f24; }
+  figcaption { padding: 10px 4px 0; color: #c9ccd3; }
+  article { max-width: 760px; margin: 0 auto; padding: 96px 40px; font: 19px/1.7 Georgia, serif; } h1 { font: 700 34px/1.2 "Segoe UI", sans-serif; margin-bottom: 18px; }
+  .call { min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 14px; text-align: center; }
+  .call i { width: 150px; height: 150px; border-radius: 50%; background: #2a2d34; display: grid; place-content: center; font: 600 58px/1 "Segoe UI"; font-style: normal; }
+  .call h1 { margin: 10px 0 0; } .call p { color: #a7abb4; } .call video { position: fixed; width: 2px; height: 2px; opacity: 0; }
+  @media (max-width: 700px) { .grid { columns: 2; padding-inline: 12px; } }
+</style>
+</head>
+<body>
+<script>
+  // show.html?grid=p02,p14  ?one=p14  ?feed=p11,v_00  ?text=ai  ?call=s_01  ?clear
+  const WORDS = {
+    p00: "The old square just after sunset", p02: "The queen's carriage has arrived", p04: "Houseboats under the mountains", p05: "Storm coming in over the river",
+    p06: "Late dinner downtown", p07: "Sunday meal prep", p10: "Autumn walk to class", p11: "He insisted on doing the shopping himself", p12: "Long way home",
+    p14: "My grandfather grows gardens in light bulbs", p15: "Day three on the trail", p16: "The house at the end of the beach", p17: "Trail marker seven",
+    p18: "Look up", p19: "High noon", p21: "Three cubs waiting for their mother", p23: "Every salad needs this", p24: "Ready to sail", p27: "The sky last night",
+  };
+  const [[mode, value]] = [...new URLSearchParams(location.search)];
+  const TEXT = {
+    ai: ["Why morning routines matter", "Establishing a consistent morning routine is one of the most effective ways to improve both productivity and overall well-being. By starting the day with intention, individuals can create a sense of structure that carries through every task that follows. Moreover, simple habits such as drinking water, stretching, and planning key priorities can significantly reduce stress while enhancing mental clarity. It is important to note that a successful routine does not need to be complicated. Instead, it should reflect personal goals, available time, and individual preferences. For example, some people benefit from a short walk, while others find value in journaling or quiet reflection. Ultimately, the key is consistency rather than perfection. Over time, these small actions accumulate, fostering resilience, focus, and a more balanced lifestyle. In conclusion, investing just a few minutes each morning can lead to meaningful and lasting improvements in how we work, think, and connect with others."],
+  };
+  const media = (n) => /^p/.test(n) ? `<img src="media/${n}.jpg" alt="">` : `<video src="media/${n}.mp4" muted loop autoplay playsinline></video>`;
+  if (mode === "clear") document.body.className = "clear";
+  else if (mode === "text") document.body.innerHTML = `<article><h1>${TEXT[value][0]}</h1><p id="t">${TEXT[value][1]}</p></article>`;
+  else if (mode === "call") document.body.innerHTML = `<div class="call"><i>?</i><h1>Unknown caller</h1><p>Says it is the bank</p><video src="media/${value}.mp4" autoplay loop playsinline></video></div>`;
+  else document.body.innerHTML = `<main class="${mode}">` + value.split(",").map((n) => `<figure>${media(n)}<figcaption>${WORDS[n] ?? ""}</figcaption></figure>`).join("") + "</main>";
+</script>
+</body>
+</html>

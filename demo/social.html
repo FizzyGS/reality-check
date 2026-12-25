@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo feed</title>
+<!-- Lookalike feeds for filming: social.html?x  ?ig  ?fb. Invented accounts, pictures and clips whose origin we know. Not the real sites. -->
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 15px/1.35 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+  svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .av { border-radius: 50%; display: grid; place-content: center; color: #fff; font-weight: 700; flex: none; width: 40px; height: 40px; }
+  .media { display: block; width: 100%; object-fit: cover; background: #1c1e22; }
+
+  .x { background: #000; color: #e7e9ea; display: grid; grid-template-columns: 250px 600px 330px; justify-content: center; gap: 0 26px; }
+  .x aside { position: sticky; top: 0; height: 100vh; padding: 10px 6px; }
+  .x nav a { display: flex; gap: 18px; align-items: center; font-size: 20px; padding: 12px; } .x nav a:first-of-type { font-weight: 700; }
+  .x .go { background: #eff3f4; color: #0f1419; font-weight: 700; font-size: 17px; border-radius: 99px; text-align: center; padding: 14px; margin: 14px 24px 0 0; }
+  .x main { border: solid #2f3336; border-width: 0 1px; }
+  .x .tabs { display: grid; grid-template-columns: 1fr 1fr; text-align: center; border-bottom: 1px solid #2f3336; color: #71767b; font-weight: 500; }
+  .x .tabs b { color: #e7e9ea; } .x .tabs > * { padding: 16px; } .x .tabs b span { border-bottom: 4px solid #1d9bf0; border-radius: 3px; padding-bottom: 12px; }
+  .x article { display: flex; gap: 12px; padding: 14px 16px; border-bottom: 1px solid #2f3336; } .x article > div:last-child { flex: 1; min-width: 0; }
+  .x .who { color: #71767b; } .x .who b { color: #e7e9ea; } .x p { margin: 2px 0 12px; }
+  .x .media { border-radius: 16px; border: 1px solid #2f3336; height: 400px; }
+  .x .act { display: flex; justify-content: space-between; color: #71767b; font-size: 13px; margin-top: 12px; } .x .act span { display: flex; gap: 6px; align-items: center; } .x .act svg { width: 18px; height: 18px; }
+  .x .box { border: 1px solid #2f3336; border-radius: 16px; padding: 14px 16px; margin-top: 14px; } .x .box h2 { font-size: 20px; margin-bottom: 10px; } .x .box div { padding: 8px 0; } .x .box small { color: #71767b; display: block; }
+  .x .find { background: #202327; border-radius: 99px; padding: 11px 18px; color: #71767b; }
+
+  .ig { background: #0c1014; color: #f5f5f5; height: 100vh; overflow: hidden; }
+  .ig aside { position: fixed; inset: 0 auto 0 0; width: 236px; padding: 30px 14px; border-right: 1px solid #262a2f; }
+  .ig h1 { font: 400 30px/1 "Segoe Script", "Brush Script MT", cursive; padding: 0 12px 30px; } .ig aside a { display: flex; gap: 16px; align-items: center; font-size: 16px; padding: 12px; } .ig aside a.on { font-weight: 700; }
+  .ig main { margin-left: 236px; height: 100vh; overflow-y: scroll; scroll-snap-type: y mandatory; }
+  .ig section { height: 100vh; scroll-snap-align: center; display: flex; justify-content: center; align-items: center; gap: 22px; padding: 58px 0 18px; }
+  .ig .reel { position: relative; height: 100%; aspect-ratio: 9/16; border-radius: 10px; overflow: hidden; } .ig .media { height: 100%; }
+  .ig .cap { position: absolute; inset: auto 0 0; padding: 60px 16px 18px; background: linear-gradient(transparent, #000b); } .ig .cap div { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; } .ig .cap .av { width: 32px; height: 32px; font-size: 13px; } .ig .cap i { border: 1px solid #fff9; border-radius: 8px; padding: 3px 11px; font: 600 13px "Segoe UI"; }
+  .ig .act { align-self: flex-end; display: grid; gap: 20px; justify-items: center; font-size: 12px; } .ig .act span { display: grid; justify-items: center; gap: 4px; }
+
+  .fb { background: #f0f2f5; color: #080809; padding-top: 56px; }
+  .fb header { position: fixed; inset: 0 0 auto; height: 56px; background: #fff; box-shadow: 0 1px 3px #0003; display: flex; align-items: center; gap: 10px; padding: 0 16px; z-index: 2; }
+  .fb .f { width: 40px; height: 40px; border-radius: 50%; background: #0866ff; color: #fff; font: 800 34px/46px "Segoe UI"; text-align: center; } .fb .find { background: #f0f2f5; border-radius: 99px; padding: 10px 16px; width: 230px; color: #65686c; }
+  .fb header nav { margin-left: auto; display: flex; gap: 14px; color: #65686c; } .fb header nav b { width: 40px; height: 40px; border-radius: 50%; background: #e2e5e9; display: grid; place-content: center; color: #080809; }
+  .fb .cols { display: grid; grid-template-columns: 300px 590px 300px; justify-content: center; gap: 40px; } .fb aside { position: sticky; top: 56px; height: 80vh; padding: 20px 0; } .fb aside a { display: flex; gap: 12px; align-items: center; padding: 9px; font-weight: 500; } .fb aside .av { width: 34px; height: 34px; font-size: 13px; }
+  .fb main { padding: 20px 0 60px; } .fb article { background: #fff; border-radius: 10px; box-shadow: 0 1px 2px #0002; margin-bottom: 18px; overflow: hidden; }
+  .fb .who { display: flex; gap: 10px; align-items: center; padding: 12px 16px 8px; } .fb .who small { color: #65686c; display: block; } .fb p { padding: 0 16px 12px; } .fb .media { height: 410px; }
+  .fb .n { display: flex; justify-content: space-between; color: #65686c; padding: 10px 16px; border-bottom: 1px solid #e4e6eb; margin: 0 0 4px; } .fb .act { display: grid; grid-template-columns: repeat(3, 1fr); color: #65686c; font-weight: 600; padding: 4px 16px 8px; } .fb .act span { display: flex; justify-content: center; align-items: center; gap: 8px; padding: 6px; } .fb .act svg { width: 20px; height: 20px; }
+.fb .media[src*=noodles], .fb .media[src*=dancecat] { object-position: 50% 30%; }
+  @media (min-width: 701px) and (max-width: 1100px) { /* a smaller window, as in the advert */
+    .x { grid-template-columns: 210px 640px; } .x aside:last-child, .fb aside:last-child { display: none; }
+    .x .media { height: 490px; }
+    .ig aside { width: 200px; } .ig main { margin-left: 200px; }
+  }
+  @media (max-width: 700px) {
+    html:has(.x), html:has(.fb) { scroll-snap-type: y mandatory; } article { scroll-snap-align: start; min-height: calc(100dvh - 10px); } .fb article { scroll-margin-top: 56px; min-height: calc(100dvh - 66px); }
+    aside, .fb .find { display: none; }
+    .x, .fb .cols { display: block; } .x main { border: 0; } .x .media { height: calc(100dvh - 200px); }
+    .ig main { margin: 0; } .ig, .ig main, .ig section { height: 100dvh; } .ig section { padding: 0; gap: 0; position: relative; } .ig .reel { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; } .ig .act { position: absolute; right: 12px; bottom: 90px; }
+    .fb main { padding: 8px 0; } .fb article { border-radius: 0; margin-bottom: 8px; } .fb .media { height: calc(100dvh - 290px); }
+  }
+</style>
+</head>
+<body>
+<script>
+  const I = (d) => `<svg viewBox="0 0 24 24">${d}</svg>`;
+  const home = I('<path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/>'), look = I('<circle cx="11" cy="11" r="7"/><path d="m21 21-5-5"/>'), bell = I('<path d="M6 16V10a6 6 0 0 1 12 0v6l2 2H4zM10 21h4"/>'),
+    mail = I('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 8 9 6 9-6"/>'), man = I('<circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 3-7 8-7s8 2 8 7"/>'), heart = I('<path d="M12 20S4 15 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/>'),
+    talk = I('<path d="M4 18.5V20l3-1.6A9 8 0 1 0 4 15z"/>'), again = I('<path d="M7 17V7h9m-3-3 3 3-3 3M17 7v10H8m3 3-3-3 3-3"/>'), share = I('<path d="M4 12v8h16v-8M12 15V3m-4 4 4-4 4 4"/>'), save = I('<path d="M6 3h12v18l-6-5-6 5z"/>'),
+    reel = I('<rect x="3" y="3" width="18" height="18" rx="4"/><path d="m10 9 5 3-5 3zM3 8h18"/>'), plane = I('<path d="M21 3 3 10l7 3 3 8zM10 13 21 3"/>'), like = I('<path d="M7 10v10H3V10zm0 0 5-7c2 0 3 2 2 4l-1 3h7l-2 10H7"/>'), views = I('<path d="M5 20v-7M10 20V6M15 20v-9M20 20V3"/>');
+  const av = (n, c) => `<span class="av" style="background:${c}">${n[0]}</span>`;
+  const pic = (m) => m.endsWith("mp4") ? `<video class="media" src="${m}" muted loop autoplay playsinline></video>` : `<img class="media" src="${m}" alt="">`;
+  const site = location.search.slice(1);
+  document.body.className = site;
+  if (site === "x") {
+    const posts = [["Omar Aviation", "omar_spots", "#3b6ea5", "2h", "Look up. Caught this one on my way to work.", "media/p18.jpg", "48", "112", "1.9K"], ["Old Places", "oldplaces", "#377d7d", "2h", "This house has been empty for forty years.", "media/p16.jpg", "302", "1.1K", "8.8K"], ["Nadia K", "nadiamakes", "#a5483b", "3h", "Found him sleeping in our garden tree this morning 😭", "social/treecat.jpg", "2.1K", "18K", "96K"],
+      ["Wild Mornings", "wildmornings", "#5b7d3a", "5h", "Three cubs waiting for their mother.", "media/p21.jpg", "85", "640", "7.2K"], ["Desert Daily", "desertdaily", "#7a4fa0", "6h", "You will not believe who we met on the road tonight", "media/p19.jpg", "930", "5.4K", "41K"], ["Sami", "samiwalks", "#377d7d", "8h", "The sky last night.", "media/p27.jpg", "12", "31", "406"]];
+    document.body.innerHTML = `<aside><nav><a>${I('<path d="M4 4l16 16M20 4 4 20" stroke-width="2.6"/>')}</a><a>${home}Home</a><a>${look}Explore</a><a>${bell}Notifications</a><a>${mail}Messages</a><a>${save}Bookmarks</a><a>${man}Profile</a></nav><div class="go">Post</div></aside>
+      <main><div class="tabs"><b><span>For you</span></b><span>Following</span></div>${posts.map(([n, h, c, t, w, m, a, b, d], i) => `<article id="p${i}">${av(n, c)}<div><div class="who"><b>${n}</b> @${h} · ${t}</div><p>${w}</p>${pic(m)}<div class="act"><span>${talk}${a}</span><span>${again}${b}</span><span>${heart}${d}</span><span>${views}</span><span>${share}</span></div></div></article>`).join("")}</main>
+      <aside><div class="find">Search</div><div class="box"><h2>What's happening</h2><div><small>Trending</small><b>Desert sunrise</b><small>12.4K posts</small></div><div><small>Photography · Trending</small><b>Golden hour</b><small>8,120 posts</small></div><div><small>Trending</small><b>Weekend plans</b><small>31K posts</small></div></div></aside>`;
+  } else if (site === "ig") {
+    const reels = [["lab.at.home", "#a03b6e", "Wait for it... this grew overnight 🌱", "social/plants.mp4", "84.2K", "1,204"], ["quiet.evenings", "#3b6ea5", "Make a wish 🕯️", "social/candle.mp4", "12.9K", "318"], ["fresh.by.lina", "#5b7d3a", "Lunch for the whole week in one jar 🥗", "social/salad.mp4", "203K", "4,871"], ["light.lover", "#7a4fa0", "I made a rainbow in my room 🌈", "social/rainbow.mp4", "51K", "902"]];
+    document.body.innerHTML = `<aside><h1>Instagram</h1><a>${home}Home</a><a>${look}Search</a><a class="on">${reel}Reels</a><a>${plane}Messages</a><a>${heart}Notifications</a><a>${man}Profile</a></aside><main>${reels.map(([n, c, w, m, l, k], i) => `<section id="p${i}"><div class="reel">${pic(m)}<div class="cap"><div>${av(n, c)}<b>${n}</b><i>Follow</i></div>${w}</div></div><div class="act"><span>${heart}${l}</span><span>${talk}${k}</span><span>${plane}</span><span>${save}</span></div></section>`).join("")}</main>`;
+  } else {
+    const posts = [["Huda Rahman", "#a5483b", "Yesterday at 18:20", "This lady on the train was sharing her noodles with a dog 😂", "social/noodles.jpg", "14K", "2.3K comments"], ["Yousef Mountain Trips", "#3b6ea5", "3 hrs", "Houseboats under the mountains. No filter needed.", "media/p04.jpg", "212", "19 comments"], ["Good Life Stories", "#5b7d3a", "5 hrs", "He won first place at the school talent show! Share to say well done 👏", "social/dancecat.jpg", "9.8K", "1.1K comments"], ["Mira", "#7a4fa0", "7 hrs", "Autumn walk to class.", "media/p10.jpg", "64", "8 comments"]];
+    const side = [["Friends", "#0866ff"], ["Memories", "#7a4fa0"], ["Saved", "#a03b6e"], ["Groups", "#377d7d"], ["Video", "#a5483b"]], people = [["Layla", "#5b7d3a"], ["Hassan", "#3b6ea5"], ["Reem", "#a5483b"], ["Khalid", "#377d7d"]];
+    document.body.innerHTML = `<header><span class="f">f</span><span class="find">Search Facebook</span><nav><b>${bell}</b><b>${mail}</b><b>${man}</b></nav></header><div class="cols"><aside>${side.map(([n, c]) => `<a>${av(n, c)}${n}</a>`).join("")}</aside>
+      <main>${posts.map(([n, c, t, w, m, l, k], i) => `<article id="p${i}"><div class="who">${av(n, c)}<div><b>${n}</b><small>${t}</small></div></div><p>${w}</p>${pic(m)}<div class="n"><span>👍❤️ ${l}</span><span>${k}</span></div><div class="act"><span>${like}Like</span><span>${talk}Comment</span><span>${share}Share</span></div></article>`).join("")}</main><aside><b style="color:#65686c">Contacts</b>${people.map(([n, c]) => `<a>${av(n, c)}${n}</a>`).join("")}</aside></div>`;
+  }
+  if (location.hash) document.querySelector(location.hash).scrollIntoView();
+</script>
+</body>
+</html>

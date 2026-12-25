@@ -1,0 +1,27 @@
+{
+  "url": "http://127.0.0.1:8800/social.html?x",
+  "viewport": { "width": 1360, "height": 765 },
+  "style": { "background": { "gradient": ["#07101F", "#17427a"], "angle": 135 }, "padding": 28, "radius": 14, "cursor": "arrow", "click": "ripple", "maxZoom": 2.2, "captions": false },
+  "output": { "width": 1920, "height": 1080, "fps": 30 },
+  "steps": [
+    { "zoomTo": "at=560,250", "zoom": 1.7, "hold": 0.9 },
+    { "scroll": "css=#p1 .media", "zoom": false },
+    { "zoomTo": "at=600,290", "zoom": 1.9, "hold": 0.8 },
+    { "click": "at=450,205", "zoom": 1.7, "hold": 1.6 },
+    { "click": "at=680,272", "zoom": 1.7 },
+    { "scroll": "css=#p2 .media", "zoom": false },
+    { "zoomTo": "at=600,290", "zoom": 1.9, "hold": 0.5 },
+    { "scroll": "css=#p3 .media", "zoom": false },
+    { "zoomTo": "at=600,290", "zoom": 1.9, "hold": 0.6 },
+    { "goto": "http://127.0.0.1:8800/social.html?ig", "hold": 0.8 },
+    { "zoomTo": "at=720,250", "zoom": 1.7, "hold": 1.4 },
+    { "scroll": "css=#p1", "zoom": false, "hold": 1 },
+    { "zoomTo": "at=720,250", "zoom": 1.7, "hold": 1.2 },
+    { "goto": "http://127.0.0.1:8800/social.html?fb", "hold": 0.4 },
+    { "zoomTo": "at=560,290", "zoom": 1.9, "hold": 0.8 },
+    { "scroll": "css=#p1 .media", "zoom": false, "hold": 0.4 },
+    { "zoomTo": "at=560,290", "zoom": 1.9, "hold": 0.6 },
+    { "scroll": "css=#p2 .media", "zoom": false, "hold": 0.4 },
+    { "zoomTo": "at=560,290", "zoom": 1.9, "hold": 1 }
+  ]
+}

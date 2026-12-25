@@ -1,0 +1,56 @@
+{
+  "50": {
+    "human texts": 150,
+    "ai texts": 56,
+    "at 0.998": "human flagged 7.3%, AI caught 5%",
+    "at 0.9995": "human flagged 2.7%, AI caught 2%",
+    "at 0.9998": "human flagged 0.0%, AI caught 0%",
+    "at 0.9999": "human flagged 0.0%, AI caught 0%",
+    "AI called no signs": "32%"
+  },
+  "80": {
+    "human texts": 150,
+    "ai texts": 56,
+    "at 0.998": "human flagged 7.3%, AI caught 41%",
+    "at 0.9995": "human flagged 4.7%, AI caught 29%",
+    "at 0.9998": "human flagged 2.7%, AI caught 16%",
+    "at 0.9999": "human flagged 0.7%, AI caught 9%",
+    "AI called no signs": "7%"
+  },
+  "120": {
+    "human texts": 150,
+    "ai texts": 56,
+    "at 0.998": "human flagged 10.7%, AI caught 80%",
+    "at 0.9995": "human flagged 6.0%, AI caught 70%",
+    "at 0.9998": "human flagged 3.3%, AI caught 52%",
+    "at 0.9999": "human flagged 2.0%, AI caught 39%",
+    "AI called no signs": "0%"
+  },
+  "160": {
+    "human texts": 62,
+    "ai texts": 56,
+    "at 0.998": "human flagged 8.1%, AI caught 93%",
+    "at 0.9995": "human flagged 3.2%, AI caught 84%",
+    "at 0.9998": "human flagged 1.6%, AI caught 71%",
+    "at 0.9999": "human flagged 1.6%, AI caught 54%",
+    "AI called no signs": "2%"
+  },
+  "200": {
+    "human texts": 29,
+    "ai texts": 55,
+    "at 0.998": "human flagged 0.0%, AI caught 95%",
+    "at 0.9995": "human flagged 0.0%, AI caught 89%",
+    "at 0.9998": "human flagged 0.0%, AI caught 85%",
+    "at 0.9999": "human flagged 0.0%, AI caught 71%",
+    "AI called no signs": "0%"
+  },
+  "250": {
+    "human texts": 12,
+    "ai texts": 24,
+    "at 0.998": "human flagged 0.0%, AI caught 100%",
+    "at 0.9995": "human flagged 0.0%, AI caught 88%",
+    "at 0.9998": "human flagged 0.0%, AI caught 83%",
+    "at 0.9999": "human flagged 0.0%, AI caught 67%",
+    "AI called no signs": "0%"
+  }
+}

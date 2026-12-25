@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Check a phone call</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; display: grid; place-items: center; padding: 32px; background: var(--background); color: var(--text); font: 17px/1.5 "Segoe UI Variable Text", "Segoe UI", sans-serif; }
+  main { width: min(520px, 100%); }
+  canvas { display: block; width: 260px; height: 260px; margin: 0 auto 28px; }
+  h1 { font-size: 34px; font-weight: 650; line-height: 1.15; text-align: center; }
+  #sub { color: var(--muted); text-align: center; margin: 8px 0 28px; min-height: 26px; }
+  .tile { background: var(--tile); border-radius: 26px; padding: 22px 24px; }
+  .agree { display: flex; gap: 12px; margin: 14px 0; cursor: pointer; }
+  .agree input { width: 20px; height: 20px; flex: none; margin-top: 3px; accent-color: var(--accent); }
+  .law { color: var(--unsure); font-size: 14px; }
+  button { width: 100%; border: 0; border-radius: 26px; padding: 17px; margin-top: 18px; font: 600 16px/1 "Segoe UI Variable Text", "Segoe UI", sans-serif; background: var(--accent); color: var(--on_accent); cursor: pointer; }
+  button:disabled { opacity: .35; cursor: default; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+</style>
+<main>
+  <canvas id="dial" width="520" height="520" aria-hidden="true"></canvas>
+  <h1 id="title" role="status">Check a phone call</h1>
+  <p id="sub">Works with any phone, iPhone too.</p>
+  <section class="tile">
+    <div id="ask">
+      <p>Put the call on speaker and hold the phone next to this laptop. Let the caller do the talking: the microphone hears you as well.</p>
+      <label class="agree"><input id="agree" type="checkbox"> Everyone on this call knows and agreed</label>
+      <p class="law">Sound stays on this laptop and is never recorded or saved. Listening to a private call without consent can be a crime, including in the UAE.</p>
+    </div>
+    <button id="go" disabled>Start listening</button>
+  </section>
+</main>
+<script src="brand.js"></script>
+<script src="ear.js"></script>
+<script src="mic.js"></script>
+</html>

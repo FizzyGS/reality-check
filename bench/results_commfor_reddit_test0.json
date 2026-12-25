@@ -1,0 +1,37 @@
+{
+  "model": "commfor",
+  "data": "reddit_test0",
+  "original_files": {
+    "n_real": 400,
+    "n_fake": 400,
+    "auc": 0.7468,
+    "fake_caught_at_0.5": 0.275,
+    "real_flagged_at_0.5": 0.0175,
+    "fake_caught_at_5pct_false_alarms": 0.3375
+  },
+  "as_seen_in_feed": {
+    "n_real": 400,
+    "n_fake": 400,
+    "auc": 0.7409,
+    "fake_caught_at_0.5": 0.255,
+    "real_flagged_at_0.5": 0.0225,
+    "fake_caught_at_5pct_false_alarms": 0.3325
+  },
+  "seconds": 269,
+  "feed_image": {
+    "n_real": 316,
+    "n_fake": 34,
+    "auc": 0.7722,
+    "fake_caught_at_0.5": 0.3235,
+    "real_flagged_at_0.5": 0.019,
+    "fake_caught_at_5pct_false_alarms": 0.4118
+  },
+  "feed_video": {
+    "n_real": 84,
+    "n_fake": 366,
+    "auc": 0.7573,
+    "fake_caught_at_0.5": 0.2486,
+    "real_flagged_at_0.5": 0.0357,
+    "fake_caught_at_5pct_false_alarms": 0.2923
+  }
+}

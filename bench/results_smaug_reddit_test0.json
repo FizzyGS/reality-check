@@ -1,0 +1,37 @@
+{
+  "model": "smaug",
+  "data": "reddit_test0",
+  "original_files": {
+    "n_real": 400,
+    "n_fake": 400,
+    "auc": 0.9779,
+    "fake_caught_at_0.5": 0.77,
+    "real_flagged_at_0.5": 0.0175,
+    "fake_caught_at_5pct_false_alarms": 0.895
+  },
+  "as_seen_in_feed": {
+    "n_real": 400,
+    "n_fake": 400,
+    "auc": 0.8924,
+    "fake_caught_at_0.5": 0.52,
+    "real_flagged_at_0.5": 0.01,
+    "fake_caught_at_5pct_false_alarms": 0.6725
+  },
+  "seconds": 604,
+  "feed_image": {
+    "n_real": 316,
+    "n_fake": 34,
+    "auc": 0.973,
+    "fake_caught_at_0.5": 0.7941,
+    "real_flagged_at_0.5": 0.0095,
+    "fake_caught_at_5pct_false_alarms": 0.9118
+  },
+  "feed_video": {
+    "n_real": 84,
+    "n_fake": 366,
+    "auc": 0.8533,
+    "fake_caught_at_0.5": 0.4945,
+    "real_flagged_at_0.5": 0.0119,
+    "fake_caught_at_5pct_false_alarms": 0.5628
+  }
+}

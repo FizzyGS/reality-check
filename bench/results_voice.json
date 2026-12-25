@@ -1,0 +1,39 @@
+{
+  "clips": 400,
+  "auc": 0.9618,
+  "at 0.01": {
+    "fake_caught": 0.82,
+    "real_flagged": 0.045
+  },
+  "at 0.05": {
+    "fake_caught": 0.45,
+    "real_flagged": 0.0
+  },
+  "at 0.2": {
+    "fake_caught": 0.265,
+    "real_flagged": 0.0
+  },
+  "at 0.5": {
+    "fake_caught": 0.165,
+    "real_flagged": 0.0
+  },
+  "at 0.8": {
+    "fake_caught": 0.1,
+    "real_flagged": 0.0
+  },
+  "caught_per_generator_at_0.5": {
+    "el": 0.05,
+    "hg": 0.0,
+    "hu": 0.48,
+    "lv": 0.13,
+    "po": 0.23,
+    "real": 0.0,
+    "sp": 0.12
+  },
+  "real_quantiles": [
+    0.0026,
+    0.0071,
+    0.0088,
+    0.0262
+  ]
+}

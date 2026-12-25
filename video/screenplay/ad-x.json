@@ -1,0 +1,12 @@
+{
+  "url": "http://127.0.0.1:8800/social.html?x",
+  "viewport": { "width": 960, "height": 760 },
+  "style": { "background": "#000000", "padding": 0, "radius": 0, "shadow": false, "cursor": "arrow", "click": "ripple", "maxZoom": 1, "captions": false },
+  "output": { "width": 1920, "height": 1520, "fps": 30 },
+  "steps": [
+    { "pause": 4.5 },
+    { "scroll": "css=#p1 .media", "zoom": false, "hold": 5 },
+    { "scroll": "css=#p2 .media", "zoom": false, "hold": 3 },
+    { "click": "at=480,24", "zoom": false, "hold": 5 }
+  ]
+}
